@@ -1,0 +1,6 @@
+<svg width="93" height="93" viewBox="0 0 93 93" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="46.5" cy="46.5" r="46" transform="matrix(0 -1 -1 0 93 93)" fill="#1D1D1D"/>
+<circle cx="46.5" cy="46.5" r="46" transform="matrix(0 -1 -1 0 93 93)" stroke="#F5F5F5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M44.1115 37.4435L25 44.8582L29.777 47L46.5 41.0385L63.223 47L68 44.8582L48.8885 37.4435C48.255 37.1595 47.3958 37 46.5 37C45.6042 37 44.745 37.1595 44.1115 37.4435Z" fill="#CC4699"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M44.1115 47.4435L25 54.8582L29.777 57L46.5 51.0385L63.223 57L68 54.8582L48.8885 47.4435C48.255 47.1595 47.3958 47 46.5 47C45.6042 47 44.745 47.1595 44.1115 47.4435Z" fill="#CC4699"/>
+</svg>
